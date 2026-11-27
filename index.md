@@ -43,6 +43,11 @@ Business graduate with hands-on experience in **retail sales**, **customer insig
 *Step-by-step guide*
 - [How I Built This E-Portfolio](./eportfolio-guide/): how I created this site with GitHub Pages, Jekyll, and the Minimal theme
 
+### OM 620 Group Assignments
+*Python and pandas in VS Code, CSUSM | Fall 2026*
+
+[OM 620 Assignments 1 and 2](./OM620-Assignments/) covers how my group cleaned a transaction dataset and calculated the safety stock by SKU.
+
 ### Marketing Research & Social Media Simulation
 *Stukent Simulations (Coursework), CSUSM | Fall 2024 – Spring 2025*
 1. Executed **A/B testing** and campaign performance analysis across paid and organic channels
