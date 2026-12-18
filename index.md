@@ -14,6 +14,32 @@ layout: default
 ## Summary
 Business graduate with hands-on experience in **retail sales**, **customer insights**, and **digital marketing**. Currently pursuing an MS in Business Analytics, with an analytical mindset and a proven ability to drive revenue through data-informed decisions. Open to roles in *sales, marketing, operations, and analytics*.
 
+## Projects
+
+### E-Portfolio Guide
+*Step-by-step guide*
+- [How I Built This E-Portfolio](./eportfolio-guide/): how I created this site with GitHub Pages, Jekyll, and the Minimal theme
+
+### OM 621 Transportation Cost Estimation and Forecasting
+*Python, plotnine and Power BI, CSUSM | Fall 2026*
+
+[Transportation Cost Estimation and Forecasting](./OM621-Assignments/) covers how I explored 208,799 shipments in Python and built a Power BI dashboard to forecast transportation costs for Hunter Industries.
+
+### OM 620 Safety Stock by SKU
+*Python and pandas in VS Code, CSUSM | Fall 2026*
+
+[Calculating Safety Stock by SKU](./OM620-Assignments/) covers how my group cleaned a transaction dataset and calculated the safety stock by SKU.
+
+### Marketing Research & Social Media Simulation
+*Stukent Simulations (Coursework), CSUSM | Fall 2024 – Spring 2025*
+1. Executed **A/B testing** and campaign performance analysis across paid and organic channels
+2. Identified underperforming segments to improve simulated ROI
+3. Managed end-to-end campaign execution with defined KPI targets, monitoring engagement, CTR, and conversion data to guide content and targeting decisions
+
+### E-Portfolio
+*Built with GitHub Pages and the Jekyll `minimal` theme*
+- This site, written in Markdown and deployed through GitHub Pages
+
 ## Education
 
 ### M.S., Business Analytics (MSBA)
@@ -36,27 +62,6 @@ Business graduate with hands-on experience in **retail sales**, **customer insig
 *Healdsburg, CA | 2021 – 2023*
 - Delivered premium service in luxury resort and private club settings, managing banquets and VIP events
 - Consistently upsold food and beverage offerings, contributing to higher per-table revenue and repeat guest visits
-
-## Projects
-
-### E-Portfolio Guide
-*Step-by-step guide*
-- [How I Built This E-Portfolio](./eportfolio-guide/): how I created this site with GitHub Pages, Jekyll, and the Minimal theme
-
-### OM 620 Group Assignments
-*Python and pandas in VS Code, CSUSM | Fall 2026*
-
-[OM 620 Assignments 1 and 2](./OM620-Assignments/) covers how my group cleaned a transaction dataset and calculated the safety stock by SKU.
-
-### Marketing Research & Social Media Simulation
-*Stukent Simulations (Coursework), CSUSM | Fall 2024 – Spring 2025*
-1. Executed **A/B testing** and campaign performance analysis across paid and organic channels
-2. Identified underperforming segments to improve simulated ROI
-3. Managed end-to-end campaign execution with defined KPI targets, monitoring engagement, CTR, and conversion data to guide content and targeting decisions
-
-### E-Portfolio
-*Built with GitHub Pages and the Jekyll `minimal` theme*
-- This site, written in Markdown and deployed through GitHub Pages
 
 ## Skills & Tools
 - **Analytics:** A/B Testing · ROI Analysis · Data Visualization · Revenue Analysis · Campaign Management
