@@ -145,7 +145,7 @@ In Assignment 1, I wrote the story I wanted to tell before I had any data. Assig
 
 ## References
 
-Karimi, M. (2026). OSBA 621: Advanced Visual Analytics [Lecture slides and notebooks]. California State University San Marcos.
+Karimi, M. (2026). OM 621: Advanced Visual Analytics [Lecture slides and notebooks]. California State University San Marcos.
 
 The full references for each assignment are included in the Assignment 1 report and at the end of the Assignment 2 notebook.
 
